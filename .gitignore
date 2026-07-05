@@ -1,0 +1,18 @@
+
+target/
+*.class
+dependency-reduced-pom.xml
+ 
+# Runtime data and generated artifacts
+data/
+reports/
+backup/
+ 
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+ 
